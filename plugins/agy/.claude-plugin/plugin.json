@@ -1,0 +1,7 @@
+{
+  "name": "agy",
+  "version": "1.0.0",
+  "description": "Delegate work from Claude Code to the Antigravity CLI (agy): a skill plus a runner with a quota guard and a token usage log.",
+  "author": { "name": "vrykolakas166" },
+  "keywords": ["agy", "antigravity", "gemini", "delegate"]
+}

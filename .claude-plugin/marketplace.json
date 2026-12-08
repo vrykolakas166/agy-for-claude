@@ -1,0 +1,16 @@
+{
+  "name": "agy-tools",
+  "owner": {
+    "name": "vrykolakas166"
+  },
+  "metadata": {
+    "description": "Claude Code tools for delegating work to the Antigravity CLI (agy)."
+  },
+  "plugins": [
+    {
+      "name": "agy",
+      "source": "./plugins/agy",
+      "description": "Delegate work from Claude Code to the Antigravity CLI (agy)."
+    }
+  ]
+}
